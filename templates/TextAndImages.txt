@@ -1,0 +1,13 @@
+<div class="TextAndImages">
+
+    <div class="TextContainer">
+        <p>
+            
+        </p>
+    </div>
+
+    <div class="ImageContainer">
+        <img src="">
+    </div>
+
+</div>

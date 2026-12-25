@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARTICLE-TITLE</title>
+    <link rel="icon" href="https://github.com/thatoneLilypad73.png">
+    <link href='https://fonts.googleapis.com/css?family=Raleway' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <div class="TitleAndIcons">
+            <div class="TitleContainer">
+                <h1 id="Top">
+                    Left Outside
+                </h1>
+            </div>
+        
+            <div class="Icons">
+                <button id="HomeButton" onclick="redirectTo('index.html')">
+                    <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png">
+                </button>
+                <button id="Games" onclick="redirectTo('games.html')">
+                    <img src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png">
+                </button>
+                <button id="other">
+                    <img src="https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-21.png">
+                </button>
+            </div>
+        </div>
+        <div class="banner">
+            <img src="">
+        </div>
+    </header>
+
+    <main>
+
+    </main>
+
+    <script>
+        function redirectTo(link) {
+            location.replace(link)
+        }
+    </script>
+</body>

@@ -1,0 +1,18 @@
+<button onclick="redirectTo('')" class="invisible">
+        <article class="articles">
+            <div class="ThumbnailImage">
+                <img src="">
+            </div>
+            <div class="ArticleText">
+                <h2>
+                    
+                </h2>
+                <div class="HashtagHolder">
+                    <div class="Hashtag">#</div>
+                </div>
+                <p>
+                    
+                </p>
+            </div>
+        </article>
+</button>
