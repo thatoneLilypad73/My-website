@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lilypad's Site - Home</title>
+    <link rel="icon" href="https://github.com/thatoneLilypad73.png">
+    <link href='https://fonts.googleapis.com/css?family=Raleway' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <div class="TitleAndIcons">
+            <div class="TitleContainer">
+                <h1>
+                    Lilypad's Site
+                </h1>
+            </div>
+        
+            <div class="Icons">
+                <button id="HomeButton" class="CurrentlyActive">
+                    <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png">
+                </button>
+                <button id="Games">
+                    <img src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png" onclick="redirectTo('games.html')" class="invisible">
+                </button>
+                <button id="other">
+                    <img src="https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-21.png" onclick="redirectTo('https://www.w3schools.com')" class="invisible">
+                </button>
+            </div>
+        </div>
+        <div class="banner">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10">
+        </div>
+    </header>
+    
+    <main>
+        <p class="NotYet">
+            No articles yet... Come back later! 
+        </p>
+        <button id="BackToTop">
+            <a href="#Top">Back to Top</a>
+        </button>
+    </main>
+    <script>
+        function redirectTo(link) {
+            location.replace(link)
+        }
+    </script>
+</body>
+</html>
