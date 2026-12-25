@@ -203,7 +203,7 @@ img:not(.FullImage) {
 }
 
 .ImageContainer {
-  flex: 0 0 320px;
+  flex: 0 0 25vw;
   min-width: 0;
   position: relative;
 }
