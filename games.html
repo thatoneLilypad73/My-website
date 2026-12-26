@@ -1,68 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="styles.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lilypad's Site - Games</title>
-    <link rel="icon" href="https://github.com/thatoneLilypad73.png">
-    <link href='https://fonts.googleapis.com/css?family=Raleway' rel='stylesheet'>
-    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
-</head>
-<body>
+    <link rel="icon" href="https://github.com/thatoneLilypad73.png" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Raleway"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <header>
-        <div class="TitleAndIcons">
-            <div class="TitleContainer">
-                <h1>
-                    Lilypad's Site - Games
-                </h1>
-            </div>
-        
-            <div class="Icons">
-                <button id="HomeButton" onclick="redirectTo('index.html')">
-                    <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png">
-                </button>
-                <button id="Games" class="CurrentlyActive">
-                    <img src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png">
-                </button>
-                <button id="other">
-                    <img src="https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-21.png">
-                </button>
-            </div>
+      <div class="TitleAndIcons">
+        <div class="TitleContainer">
+          <h1>Lilypad's Site - Games</h1>
         </div>
-        <div class="banner">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10">
+
+        <div class="Icons">
+            <a id="HomeButton" href="index.html">
+                <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png" />
+            </a>
+            <a id="Games" class="CurrentlyActive" href="games.html">
+                <img
+                src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png"
+                />
+            </a>
+            <a href="mailto:that_one_lilypad73@yahoo.com">
+                <img
+                    src="https://cdn-icons-png.magnific.com/256/154/154468.png?semt=ais_white_label"
+                />
+            </a>
         </div>
+      </div>
+      <div class="banner">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10"
+        />
+      </div>
     </header>
     <main>
-        <button onclick="redirectTo('Left Outside.html')" class="invisible">
+      <button onclick="redirectTo('Left Outside.html')" class="invisible">
         <article class="articles">
-            <div class="ThumbnailImage">
-                <img src="https://img.itch.zone/aW1nLzg1NTg5NjgucG5n/315x250%23c/9rD6cd.png">
+          <div class="ThumbnailImage">
+            <img
+              src="https://img.itch.zone/aW1nLzg1NTg5NjgucG5n/315x250%23c/9rD6cd.png"
+            />
+          </div>
+          <div class="ArticleText">
+            <h2>Left Outside - My first itch.io Game Jam Project</h2>
+            <div class="HashtagHolder">
+              <div class="Hashtag Scratch">#Scratch</div>
+              <div class="Hashtag Finished">#Finished</div>
+              <div class="Hashtag GameJam">#GameJam</div>
             </div>
-            <div class="ArticleText">
-                <h2>
-                    Left Outside - My first itch.io Game Jam Project
-                </h2>
-                <div class="HashtagHolder">
-                    <div class="Hashtag Scratch">#Scratch</div>
-                    <div class="Hashtag Finished">#Finished</div>
-                    <div class="Hashtag GameJam">#GameJam</div>
-                </div>
-                <p>
-                    A game about a dog who was left out in the rain and tries not to get wet using an umbrella. A simple premise for a simple game. Somehow, i managed to get a very good rating. But how did I make it and how did I feel participating in my first game jam?
-                </p>
-            </div>
+            <p>
+              A game about a dog who was left out in the rain and tries not to
+              get wet using an umbrella. A simple premise for a simple game.
+              Somehow, i managed to get a very good rating. But how did I make
+              it and how did I feel participating in my first game jam?
+            </p>
+          </div>
         </article>
-        </button>
+      </button>
     </main>
     <button id="BackToTop">
-            <a href="#Top">Back to Top</a>
-        </button>
+      <a href="#Top">Back to Top</a>
+    </button>
     <script>
-        function redirectTo(link) {
-            location.replace(link)
-        }
+      function redirectTo(link) {
+        location.replace(link);
+      }
     </script>
-</body>
+  </body>
 </html>

@@ -1,70 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="styles.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lilypad's Site - Home</title>
-    <link rel="icon" href="https://github.com/thatoneLilypad73.png">
-    <link href='https://fonts.googleapis.com/css?family=Raleway' rel='stylesheet'>
-    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
-</head>
-<body>
+    <link rel="icon" href="https://github.com/thatoneLilypad73.png" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Raleway"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <header>
-        <div class="TitleAndIcons">
-            <div class="TitleContainer">
-                <h1>
-                    Lilypad's Site
-                </h1>
-            </div>
-        
-            <div class="Icons">
-                <button id="HomeButton" class="CurrentlyActive">
-                    <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png">
-                </button>
-                <button id="Games">
-                    <img src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png" onclick="redirectTo('games.html')" class="invisible">
-                </button>
-                <button id="other">
-                    <img src="https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-21.png" onclick="redirectTo('https://www.w3schools.com')" class="invisible">
-                </button>
-            </div>
+      <div class="TitleAndIcons">
+        <div class="TitleContainer">
+          <h1>Lilypad's Site</h1>
         </div>
-        <div class="banner">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10">
-        </div>
-    </header>
-    
-    <main>
-        
-        <button onclick="redirectTo('ProgAndProgLang.html')" class="invisible">
-                <article class="articles">
-                    <div class="ThumbnailImage">
-                        <img src="images\Banners\ProgAndProgLangBanner.png">
-                    </div>
-                    <div class="ArticleText">
-                        <h2>
-                            Languages & Programs
-                        </h2>
-                        <div class="HashtagHolder">
-                            <div class="Hashtag">#Programs</div>
-                            <div class="Hashtag">#Languages</div>
-                        </div>
-                        <p>
-                            Coding comes with many different languages,each having peaks in diferent areas. Picking one to use is not an easy task. At the moment, I feel overwhelmed by all the options I could follow and I am scared I will not exel in any. But that’s left to be seen.
-                        </p>
-                    </div>
-                </article>
-        </button>
 
-        <button id="BackToTop">
-            <a href="#Top">Back to Top</a>
-        </button>
+        <div class="Icons">
+            <a id="HomeButton" class="CurrentlyActive" href="index.html">
+                <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png" />
+            </a>
+            <a id="Games" href="games.html">
+                <img
+                src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png"
+                />
+            </a>
+            <a href="mailto:that_one_lilypad73@yahoo.com">
+                <img
+                    src="https://cdn-icons-png.magnific.com/256/154/154468.png?semt=ais_white_label"
+                />
+            </a>
+        </div>
+      </div>
+      <div class="banner">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10"
+        />
+      </div>
+    </header>
+
+    <main>
+      <button onclick="redirectTo('ProgAndProgLang.html')" class="invisible">
+        <article class="articles">
+          <div class="ThumbnailImage">
+            <img src="images\Banners\ProgAndProgLangBanner.png" />
+          </div>
+          <div class="ArticleText">
+            <h2>Languages & Programs</h2>
+            <div class="HashtagHolder">
+              <div class="Hashtag">#Programs</div>
+              <div class="Hashtag">#Languages</div>
+            </div>
+            <p>
+              Coding comes with many different languages,each having peaks in
+              diferent areas. Picking one to use is not an easy task. At the
+              moment, I feel overwhelmed by all the options I could follow and I
+              am scared I will not exel in any. But that’s left to be seen.
+            </p>
+          </div>
+        </article>
+      </button>
+
+      <button id="BackToTop">
+        <a href="#Top">Back to Top</a>
+      </button>
     </main>
     <script>
-        function redirectTo(link) {
-            location.replace(link)
-        }
+      function redirectTo(link) {
+        location.replace(link);
+      }
     </script>
-</body>
+  </body>
 </html>

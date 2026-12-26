@@ -24,8 +24,8 @@
                 <button id="Games" onclick="redirectTo('games.html')">
                     <img src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png">
                 </button>
-                <button id="other">
-                    <img src="https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-21.png">
+                <a href="mailto:that_one_lilypad73@yahoo.com"><button id="mail"></a>
+                    <img src="https://cdn-icons-png.magnific.com/256/154/154468.png?semt=ais_white_label">
                 </button>
             </div>
         </div>
