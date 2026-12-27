@@ -8,6 +8,7 @@
   --lighterColorMargin: #759247;
   border-radius: 20px;
   scroll-behavior: smooth;
+  scrollbar-color: var(--lighterColor) var(--shadowColor);
 }
 
 .Icons img {
@@ -292,4 +293,17 @@ table{
     letter-spacing: 1.5px;
     text-align: center;
     filter: drop-shadow(var(--shadowColor) 10px 10px 10px);
+}
+
+@media screen and (max-width: 560px){
+  .articles, header, .TextAndImages{
+    flex-direction: column;
+    height:fit-content;
+  }
+  .Icons{
+    flex-wrap: wrap;
+  }
+  .TitleAndIcons{
+    height:fit-content;
+  }
 }
