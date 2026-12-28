@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="stylesheet" href="styles.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lilypad's Site - Home</title>
+    <title></title>
     <link rel="icon" href="https://github.com/thatoneLilypad73.png" />
     <link
       href="https://fonts.googleapis.com/css?family=Raleway"
@@ -23,7 +23,7 @@
         </div>
 
         <div class="Icons">
-            <a id="HomeButton" class="CurrentlyActive" href="index.html">
+            <a id="HomeButton" href="index.html">
                 <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png" />
             </a>
             <a id="Games" href="games.html">
@@ -40,7 +40,7 @@
       </div>
       <div class="banner">
         <img
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10"
+          src=""
         />
       </div>
     </header>

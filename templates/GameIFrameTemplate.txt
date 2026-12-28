@@ -1,0 +1,14 @@
+<div class="GameContainer">
+    <div class="banner1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10">
+    </div>
+
+    <div class="game">
+        <iframe src="https://scratch.mit.edu/projects/714898219/embed" class="game">
+        </iframe>
+    </div>
+
+    <div class="banner2">
+        <img src="&s=10">
+    </div>
+</div>

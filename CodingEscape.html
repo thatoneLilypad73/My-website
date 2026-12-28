@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coding Escape</title>
+    <link rel="icon" href="https://github.com/thatoneLilypad73.png" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Raleway"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="TitleAndIcons">
+        <div class="TitleContainer">
+          <h1>Coding Escape</h1>
+        </div>
+
+        <div class="Icons">
+            <a id="HomeButton" href="index.html">
+                <img src="https://cdn-icons-png.flaticon.com/256/25/25694.png" />
+            </a>
+            <a id="Games" href="games.html">
+                <img
+                src="https://www.freeiconspng.com/uploads/controller-game-icon-10.png"
+                />
+            </a>
+            <a href="mailto:that_one_lilypad73@yahoo.com">
+                <img
+                    src="https://cdn-icons-png.magnific.com/256/154/154468.png?semt=ais_white_label"
+                />
+            </a>
+        </div>
+      </div>
+      <div class="banner">
+        <img
+          src="images\Coding Escape\MainMenuNoTrophies.png"
+        />
+      </div>
+    </header>
+
+    <main>
+
+        <div class="GameContainer">
+          <div class="banner1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10">
+          </div>
+            <div class="game">
+              <iframe src="https://scratch.mit.edu/projects/714898219/embed" class="game">
+              </iframe>
+            </div>
+
+          <div class="banner2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnVKoFuB0bVTQ3I5gpZKCW80AbzEA3nqGJDBcOEXxs2g&s=10">
+          </div>
+        </div>
+
+      <div class="FullBodyText">
+        <p>
+          Coding escape is one of my Scratch projects I am quite proud of. It’s a straightforward point and click puzzle game, in which you have to escape a scratch project, using random items or scratch blocks.
+        </p>
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                I will describe each step of the puzzle, and then I will explain the mechanics and code which was needed to make the game actually work.
+              </p>
+              <p>
+                  Firstly, you have the menu screen. You are presented with the title, a laptop, a shelf (to keep track of so-called achievements), and the instruction on starting the game (pressing the enter key).
+              </p>
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images\Coding Escape\MainMenuNoTrophies.png">
+          </div>
+
+      </div>
+
+      <div class="FullBodyText">
+          <p>
+            Upon starting the game, you are transoprted inside the computer, in the scratch program. Looking back, the blackout transition did not indicate this how I wanted to, a better option would have been zooming in on the computer. 
+          </p>
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                Upon starting the game, you are transoprted inside the computer, in the scratch program. Looking back, the blackout transition did not indicate this how I wanted to, a better option would have been zooming in on the computer. 
+              </p>
+              <p>
+                The UI consists of 3 elements:
+              </p>
+              <ul>
+                <li>
+                  <b>The map:</b> indicates which room you are in, also hinting to the player that there are more rooms to explore when they begin the game.
+                </li>
+                <li>
+                  <b>A hint button:</b> in case the player gets stuck
+                </li>
+                <li>
+                  <b>An inventory system:</b> keeps track of all the items collected; the player will drag the items needed from the inventory to the place they need to be used in. Also, it is closeable, so that it doesn’t take too much of the screen.
+                </li>
+              </ul>
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/FirstRoom1.png">
+          </div>
+
+      </div>
+
+      <div class="FullBodyText">
+          <p>
+              The first room starts off simple. The two interactable objects on screen are a base Scratch Cat with no scripts in the center of the screen and a pink block tucked away in a corner. Basically, the two types of objects the player will stumble upon during the game: the item and the object it needs to be used on. 
+          </p>
+      </div>
+
+      <div class="FullBodyText">
+          <p>
+              Clicking the pink block makes a sound and dissapears, sending it to the inventory. The text of the block is “Give A.I.“. I decided on using said block to avoid having an entire script as an item. In case you aren’t familiar with pink blocks, they are Scratch’s verion of functions. They execute multiple instructions. 
+          </p>
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                After dragging the pink block over the Scratch Cat, it will gain conscience. It will thank you and give you the abillity to move around different rooms. Instead of having someone read out the lines of the cat, I had it play a meow sound with each new sentence it said. 
+              </p>
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/FirstRoom2.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                 Of course, since the player now had a new ability, I had to play out a little notifier. I chose to make a not so subtile reference to one of my favourite games, Hollow Knight. 
+              </p>
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/ArrowKeysUnlock.png">
+          </div>
+
+      </div>
+
+      <div class="FullBodyText">
+          <p>
+              Because I knew I wanted my game to also be playable on mobile devices, I added arrow buttons at the bottom of the screen. But the original intention was to have the rooms change using the keyboard.
+          </p>
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                 In the second room, you can see a sad bee,and a Megamind meme poster. Due to poor planning on my part, The text of the poster is not visible because of the inventory button. It was suposed to say: “No Nectar?“. The fact that the bee is visibly sad and the poster are suppoesed to comunicate that the bee wants some nectar. 
+              </p>
+              <p>
+                One more detail I want to mention is that the bee can’t tell you directly what it wants because it’s a bee. It can’t speak. It buzzes.
+              </p>
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/SecondRoom.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                The third room has a small sunflower, the kind you use in Plants vs Zombies. Clicking on it makes the flower grow. Eventually, it wakes up and gives you a small sun you can take.  
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/ThirdRoom.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                In the forth room you can see a sad Gigi (one of Scratches characters you can find in the sprite library) standing next to a cave. She, unlike the bee, can actually tell you her problem. She wants to get something from the cave, but it’s too dark. 
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/ForthRoom1.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                You can use the sun you got earlier to light up the cave. This will make Gigi happy ( she now has a chocolate bar). Inside the cave you can see an empty jar (it is white to indicate there is nothing in it. Unfortunately, at that point I dintn’t knowhow to make colors transparent). 
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/ForthRoom2.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                Also, you can see a dancing cat where the grass was. Clicking the cat will trigger the cat ending, the bad ening of the game. You will get sent back to the menu, where the cat will continue dancing on the screen and it will play annoying meow music for the rest of your session. I would advice playeres to restart the game if they are unfortunate enough to get this ending. 
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/CatComputer.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                In the fifth room you can see an ominous(or so I intended) door. This is the way to escape the computer. But it’s closed, with no visible keyhole. You will have to find a way to open it. 
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/FifthRoom.png">
+          </div>
+
+      </div>
+
+      <div class="FullBodyText">
+        <p>
+          The intended use of the empty jar is to gather nectar from the sunflower. The hints first send you to the poster in the bee room, before asking you where does nectar come from. Or, if you do not want to use the hints, you could just as well brute force your way through the game by dragging the jar over all objects since there aren’t too many too choose from. 
+        </p>
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                After giving the bee the nectar,it becomes very happy and gives you a next costume block to show gratitude. The block doesnt’t have any connection to the bee, I just needed a key for the door.
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/HappyBee.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                Using the next costume block on the door opens it. Clicking it triggers the Escape ending- the good ending. You get sent back to the menu where you can notice that you now have a sunflower on your desk and a golden Scratch Cat Trophy on your shelf. 
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/MenuAllEndings.png">
+          </div>
+
+      </div>
+
+      <div class="FullBodyText">
+          <p>
+              The sunflower “trophy” might seem like a weird choice, but I wanted the two endings to share one. Also, so that the player knew that they were doing something good before getting the cat. 
+          </p>
+      </div>
+
+      <div class="FullBodyText">
+          <p>
+              Initially, I wanted to have a speedrun mode, but it didn’t work properly so I gave up the ideea.
+          </p>
+      </div>
+
+      <div class="FullBodyText">
+          <p>
+              Also, when I revisited the project to write this blog post, I noticed that after you finnished the game once, the inventory system would stop working. So I went along to fix that.
+          </p>
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                One thing I didn’t mention about the inventory is that I intentionaly made it to look like the Scratch editor to make it more unique. 
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images/Coding Escape/InventoryVSEditor.png">
+          </div>
+
+      </div>
+
+      <div class="TextAndImages">
+
+          <div class="TextContainer">
+              <p>
+                Also, the music. It’s made only using notes from Scratches Music extention. I admit that I am not good at making music, but I cose this option to not bother finding music that was free to use and downloadable. Also, Scratch made music fitted with the theme, so I left it the way it was.  
+              </p>
+              
+          </div>
+
+          <div class="ImageContainer">
+              <img src="images\Coding Escape\Music code.png" width="100">
+              <img src="images\Coding Escape\Music code 2.png" width="200">
+          </div>
+
+      </div>
+      
+    </main>
+
+
+    <button id="BackToTop">
+            <a href="#Top">Back to Top</a>
+    </button>
+
+    <script>
+      function redirectTo(link) {
+        location.replace(link);
+      }
+    </script>
+
+</body>
+</html>

@@ -199,11 +199,42 @@ img:not(.FullImage) {
   box-shadow: 0px 0px 36px 0px rgba(255, 255, 255, 0.89);
 }
 
-.FullBodyText {
+.FullBodyText , .GameContainer{
   background-color: var(--lighterColor);
   padding: 10px 30px;
   margin-bottom: 20px;
   line-height: 1.7;
+}
+
+.GameContainer{
+  display: grid;
+  grid-template-areas: "banner1 Game banner2";
+  grid-template-columns: 1fr 3fr 1fr;
+  gap:16px;
+}
+
+.game{
+  grid-area: Game;
+  min-width: 0;
+  width:100%;
+  height:70vh;
+}
+
+.banner1{
+  grid-area: banner1;
+  max-width: 100%;
+}
+
+.banner2{
+  grid-area: banner2;
+  max-width: 100%;
+}
+
+.banner1 img,
+.banner2 img {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .TextAndImages {
@@ -224,7 +255,11 @@ img:not(.FullImage) {
 }
 
 .ImageContainer {
-  flex: 0 0 25vw;
+  flex: 0 0 40vw;
+  gap:5vw;
+  display:flex;
+  justify-content: center;
+  align-items: center;
   min-width: 0;
   position: relative;
 }
@@ -287,6 +322,10 @@ table{
     margin:auto;
 }
 
+li{
+  margin-bottom: 2vh;
+}
+
 .NotYet{
     color:white;
     font-size:3.5vw;
@@ -294,6 +333,8 @@ table{
     text-align: center;
     filter: drop-shadow(var(--shadowColor) 10px 10px 10px);
 }
+
+
 
 @media screen and (max-width: 560px){
   .articles, header, .TextAndImages{
