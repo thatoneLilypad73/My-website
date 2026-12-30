@@ -45,7 +45,21 @@
       </div>
     </header>
 
+    <main>
 
+        <div class="ArticleContent">
+
+              <div class="navigation">
+
+              </div>
+
+              <div class="MainContext">
+
+              </div>
+              
+        </div>
+
+    </main>
 
     <button id="BackToTop">
             <a href="#Top">Back to Top</a>
